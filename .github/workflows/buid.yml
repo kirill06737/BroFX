@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: cmake -B build
-      - run: cmake —build build —config Release —parallel 4
+      - run: cmake --build build --config Release --parallel 4
       - uses: actions/upload-artifact@v4
         with:
           name: BroFX-windows
